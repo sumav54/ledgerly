@@ -1,0 +1,12 @@
+{
+  "name": "Ledgerly",
+  "short_name": "Ledgerly",
+  "description": "Smart expense ledger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "256x256", "type": "image/x-icon" }
+  ]
+}
